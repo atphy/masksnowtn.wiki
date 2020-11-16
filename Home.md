@@ -1,4 +1,4 @@
-# Welcome to the MasksNowTN wiki!
+Welcome to the MasksNowTN wiki!
 
 
 ### Vue Tutorial
